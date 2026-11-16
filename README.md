@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/paulkonstantinregler"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://reglerproductions.com"><img src="https://img.shields.io/badge/Portfolio-reglerproductions.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles%20%26%20B2B%20Contracts-16A34A?style=for-the-badge" alt="Open to work">
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles%20%26%20B2B%20Contracts-16A34A?style=for-the-badge" alt="Open to remote roles and B2B contracts">
 </p>
 
 > 4+ years building AI-enabled software, agentic automation and multi-tenant SaaS platforms for international clients. I own delivery end to end: requirements, architecture, implementation, deployment and post-launch support.
@@ -24,7 +24,7 @@
 ## Tech stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%20/%20ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET / ASP.NET Core](https://img.shields.io/badge/.NET%20%2F%20ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -37,7 +37,7 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
 
 ## Featured projects
 
