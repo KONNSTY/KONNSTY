@@ -1,60 +1,51 @@
-<h1 align="center">Paul Konstantin Regler</h1>
-<h3 align="center">AI Software Engineer · Agentic AI &amp; LLM Integration · Full-Stack (C#/.NET, React/TypeScript, Python/FastAPI)</h3>
+# Paul Konstantin Regler
 
-<p align="center">
-  <a href="https://linkedin.com/in/paulkonstantinregler"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://reglerproductions.com"><img src="https://img.shields.io/badge/Portfolio-reglerproductions.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles%20%26%20B2B%20Contracts-16A34A?style=for-the-badge" alt="Open to work">
-</p>
+**AI Software Engineer | Full-Stack & Backend Engineer**
 
-> 4+ years building AI-enabled software, agentic automation and multi-tenant SaaS platforms for international clients. I own delivery end to end: requirements, architecture, implementation, deployment and post-launch support.
+I build AI-enabled applications, backend APIs, SaaS products and workflow automations. My background spans around 10 years of programming, including C# and real-time software development, with a current focus on applied AI and full-stack engineering.
 
-## What I do
+[Portfolio](https://reglerproductions.com) · [LinkedIn](https://linkedin.com/in/paulkonstantinregler)
 
-- **AI engineering:** LLM integration and orchestration, AI agents, RAG, prompt engineering, agentic workflows (Claude API, OpenAI, Ollama, OpenRouter)
-- **Full-stack products:** secure backends and modern frontends for B2B platforms and SaaS dashboards
-- **Real-time and creative tech:** Unity, Unreal Engine 5, WebGL, Digital Twin simulations
+**Open to remote AI engineering, backend and full-stack roles, as well as B2B contracts.**  
+International teams · DACH · Southeast Asia
 
-## Selected impact
+## Featured engineering portfolio
 
-- Architected and deployed production full-stack platforms and multi-tenant SaaS dashboards with **99.9% uptime**
-- Reduced API latency by **up to 40%** through query optimization, distributed caching and architectural refactoring
-- Integrated AI agents and LLM APIs into customer-facing and internal automation systems
+Start with the projects below to explore application architecture, API integration, AI orchestration, authentication, data persistence and deployment.
 
-## Tech stack
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **KitchenMum** | Consumer recipe application; Next.js, TypeScript, Python API, Firebase Auth, PostgreSQL and user-scoped data access. AI import and billing are prototype features. | [Source](https://github.com/KONNSTY/KitchenMum---B2C--Web-app) · [Website](https://kitchenmum.com/) |
+| **AgencyOS** | B2B agency operations and proposal workflows; Node.js, Express, authentication, signatures and payment integration. | [Source](https://github.com/KONNSTY/AgencyOS---B2B-SaaS) |
+| **Learni** | Mobile AI language tutor; Expo/React Native, FastAPI, Supabase, validated JSON contracts, spaced repetition and speech-provider abstraction. | [Source](https://github.com/KONNSTY/learni) · [Website](https://www.learni-edu.com/) |
+| **DevForge Core** | Interactive developer learning platform; Next.js, ASP.NET Core, isolated Python/C# execution, browser sandboxing and Docker. | [Source](https://github.com/KONNSTY/DevForge-Core-Public-Beta-) · [Website](https://devforgecore.reglerproductions.com/) |
+| **Polymath Productions** | Software engineering and AI integration services; public portfolio repository in preparation. | [Repository](https://github.com/KONNSTY/Polymath-Productions-Public-Portfolio) · [Website](https://reglerproductions.com/) |
+| **BabelEast / LinguaFlow** | Language-learning web application; Next.js, Supabase, offline-capable state and an AI coach with local fallback. | [Source](https://github.com/KONNSTY/BabelEast-) |
+| **Automation Projects** | Eight n8n portfolio demos covering CRM workflows, AI support, content, invoice reconciliation, RAG release governance, agent regression, incidents and access lifecycle. | [Source](https://github.com/KONNSTY/automation-projects-collection) |
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%20/%20ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+The repositories include projects at different stages of development. Their respective documentation describes implemented functionality, demo limitations and setup requirements.
 
-## Featured projects
+## Technical expertise
 
-| Project | What it shows |
-| --- | --- |
-| [**ReviewPulse AI**](https://github.com/KONNSTY/Review-Puls-Ai) | Embedded Shopify B2B micro-SaaS: AI review replies with PII scrubbing, risk flagging and opt-in, rating-gated auto-publish. TypeScript, Prisma, Supabase, OpenAI structured output, CI quality gates |
-| [**DevForge Core**](https://github.com/KONNSTY/DevForge-Core-Public-Beta-) | Dual-engine full-stack lab: Next.js frontend and ASP.NET Core 9 Minimal API with sandboxed browser execution, Roslyn C# execution and in-memory SQLite. Docker Compose, Swagger, Recruiter Mode |
-| [**LinguaFlow (BabelEast)**](https://github.com/KONNSTY/BabelEast-) | Language-learning app core: Next.js, Supabase, offline-capable client state, AI coach via OpenRouter with local fallback, lint/test/build gates |
-| [**StreetSpeed WebGL**](https://github.com/KONNSTY/StreetSpeed-WebGL-Unity) | Real-time 3D Unity WebGL application |
+| Area | Technologies & practices |
+| :--- | :--- |
+| **AI engineering** | LLM integration, retrieval-augmented generation (RAG), prompt design, structured outputs, AI agents, workflow orchestration, evaluation |
+| **Backend** | C#, .NET, ASP.NET Core, Python, FastAPI, Django, Node.js, Express, REST APIs |
+| **Frontend & mobile** | TypeScript, JavaScript, React, Next.js, Expo, React Native |
+| **Data & identity** | PostgreSQL, SQLite, EF Core, Supabase, Firebase, authentication and authorization |
+| **Infrastructure & delivery** | Docker, Git, GitHub Actions, VPS deployments, reverse proxies, testing and security-focused development |
+| **AI platforms & automation** | Azure AI Foundry, Hugging Face, OpenAI, Claude, OpenRouter, Ollama, n8n |
+| **Earlier specialization** | Unity, C#, real-time 3D, simulations and robotics-related software |
 
-## Languages
+## Additional projects
 
-German (native, C2) · English (professional, C1) · Indonesian (basic, A2)
+- [ReviewPulse AI](https://github.com/KONNSTY/Review-Puls-Ai) — AI-assisted Shopify review workflow prototype.
+- [StreetSpeed WebGL](https://github.com/KONNSTY/StreetSpeed-WebGL-Unity) — real-time Unity WebGL application.
 
-## Work with me
+## Let's connect
 
-Open to remote full-time roles, freelance engagements and B2B contracts across DACH, Southeast Asia and international markets.
-Reach me via [LinkedIn](https://linkedin.com/in/paulkonstantinregler) or [reglerproductions.com](https://reglerproductions.com).
+I am interested in applied AI, AI integration, backend and full-stack engineering opportunities, especially where I can contribute across architecture, implementation and deployment.
 
-<sub>Keywords: AI Engineer, AI Software Engineer, Agentic AI, LLM, RAG, Claude API, Full-Stack Engineer, .NET, ASP.NET Core, React, TypeScript, FastAPI, PostgreSQL, Remote, Freelance, Unity, Unreal Engine</sub>
+German (native) · English (professional) · Indonesian (basic)
+
+[LinkedIn](https://linkedin.com/in/paulkonstantinregler) · [Polymath Productions](https://reglerproductions.com)
