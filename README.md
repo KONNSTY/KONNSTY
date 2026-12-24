@@ -11,15 +11,15 @@ International teams · DACH · Southeast Asia
 
 ## Featured engineering portfolio
 
-Start with the projects below to explore application architecture, API integration, AI orchestration, authentication, data persistence and deployment.
+**Start here for a technical review:** [Polymath Productions — reviewed C#/.NET source excerpts, architecture and tests](https://github.com/KONNSTY/Polymath-Productions-Public-Portfolio). The projects below demonstrate application architecture, API integration, AI orchestration, authentication, data persistence and deployment.
 
 | Project | Engineering focus | Explore |
 | :--- | :--- | :--- |
 | **KitchenMum** | Consumer recipe application; Next.js, TypeScript, Python API, Firebase Auth, PostgreSQL and user-scoped data access. AI import and billing are prototype features. | [Source](https://github.com/KONNSTY/KitchenMum---B2C--Web-app) · [Website](https://kitchenmum.com/) |
-| **AgencyOS** | B2B agency operations and proposal workflows; Node.js, Express, authentication, signatures and payment integration. | [Source](https://github.com/KONNSTY/AgencyOS---B2B-SaaS) |
+| **AgencyOS** | B2B agency operations; Node.js, Express, Firebase, AI-assisted proposal generation, proposal acceptance, Stripe and follow-up workflows. | [Source](https://github.com/KONNSTY/AgencyOS---B2B-SaaS) |
 | **Learni** | Mobile AI language tutor; Expo/React Native, FastAPI, Supabase, validated JSON contracts, spaced repetition and speech-provider abstraction. | [Source](https://github.com/KONNSTY/learni) · [Website](https://www.learni-edu.com/) |
 | **DevForge Core** | Interactive developer learning platform; Next.js, ASP.NET Core, isolated Python/C# execution, browser sandboxing and Docker. | [Source](https://github.com/KONNSTY/DevForge-Core-Public-Beta-) · [Website](https://devforgecore.reglerproductions.com/) |
-| **Polymath Productions** | Software engineering and AI integration services; public portfolio repository in preparation. | [Repository](https://github.com/KONNSTY/Polymath-Productions-Public-Portfolio) · [Website](https://reglerproductions.com/) |
+| **Polymath Productions** | Public source showcase for an AI-assisted CRM and business platform; ASP.NET Core (.NET 10), Firebase/Firestore, REST services, Gemini, MCP, xUnit and responsive web engineering. | [Repository](https://github.com/KONNSTY/Polymath-Productions-Public-Portfolio) · [Website](https://reglerproductions.com/) |
 | **BabelEast / LinguaFlow** | Language-learning web application; Next.js, Supabase, offline-capable state and an AI coach with local fallback. | [Source](https://github.com/KONNSTY/BabelEast-) |
 | **Automation Projects** | Eight n8n portfolio demos covering CRM workflows, AI support, content, invoice reconciliation, RAG release governance, agent regression, incidents and access lifecycle. | [Source](https://github.com/KONNSTY/automation-projects-collection) |
 
